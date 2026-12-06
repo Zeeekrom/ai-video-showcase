@@ -2,13 +2,13 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Film-making with coding agents: a survey and a practice report**
+**Film-making with coding agents, extending into UI/UX and interactive experience design possibilities and efficiency**
 
 ## Abstract
 
 Most "AI video" is made by a model that generates the picture. This study looks at another route: a coding agent writes the film as code, and a renderer draws every frame. The difference matters when what is on screen has to be exact. Two recent benchmarks of video generation models report that legible, accurate on-screen text is still difficult for them [1, 2], and project films are largely made of text, interfaces, data and real evidence, where one wrong digit is a wrong claim.
 
-**The purpose of this project is to find out what the code route can and cannot do today**, by surveying the open tools and by making real films with them. It is one of a series of technology studies that use a tool, take it apart, rebuild a small part and compare.
+**The purpose of this project is to find out what the code route can and cannot do today**, by surveying the open tools and by making real films with them — and, building on the same code-driven motion and visual pipeline without changing the project name, **expanding the study into how AI changes UI/UX design, interface interaction and overall user-experience workflows in terms of both feasibility and speed**. It is one of a series of technology studies that use a tool, take it apart, rebuild a small part and compare.
 
 **The project is in progress.** Between 3 and 22 November 2026, nine pieces were finished: six project films (16 minutes in total) and three issues of a weekly news brief (5 minutes). Forty open repositories were surveyed and re-checked on 29 November. The films were written by agents and directed and signed off by one person. Rebuilding and comparing have not started.
 
@@ -90,7 +90,7 @@ Forty tools, templates and catalogues were recorded in early November and checke
 | [Payment Reconciliation Engine](https://zeeekrom.github.io/payment-reconciliation-engine/film/) | 3:57 | Engineers and technical managers | Engineering investigation on real recordings |
 | [Little Red: Sequel](https://zeeekrom.github.io/little-red-sequel/film/) | 3:15 | Game and design audiences | Pixel-style project introduction |
 | [Cyber Finance City](https://zeeekrom.github.io/cyber-finance-city/film/) | 1:24 | Training, simulation and AI application teams | Hologram-style system scan |
-| Tasmania Student Notes weekly brief, three issues | 1:13, 1:46, 2:07 | Students in Tasmania | News-package brief with an AI voice |
+| Tasmania Student Notes weekly brief, three issues ([LinkedIn Page](https://www.linkedin.com/company/144045910/): [Issue 1](https://tas-stu-notes-preview.azurewebsites.net/weekly-brief-1/) · [Issue 2](https://tas-stu-notes-preview.azurewebsites.net/weekly-brief-2/); Issue 3 on LinkedIn Page) | 1:13, 1:46, 2:07 | Students in Tasmania | News-package brief with an AI voice |
 
 No video-generation model was used. The films use the projects' own interfaces, recordings and data where these exist, with drawn scenes, diagrams and stock photographs for the rest. Concept work and synthetic data are labelled in the film or on its page. All six project pages answered when checked on 29 November 2026. The weekly brief is posted by its editor, by hand, after review.
 
@@ -158,6 +158,7 @@ Across the whole session, 98.8% of input tokens were earlier context read back f
 | Compare | The same brief on both routes; cross-vendor checking | Not started |
 | Demonstrate | A short demonstration for teams | Not started |
 | Reverse intake (Dec exploration) | Reverse-path probe: extracting spoken transcripts and structured notes from reference videos with local speech-to-text and token accounting (prototype tested locally; platform session scripts kept private) | In progress (prototype) |
+| UI/UX & interaction design extension | Extending from code-rendered motion into UI/UX design, interactive prototyping and user-experience efficiency with AI agents | Scope added |
 
 ## References
 
