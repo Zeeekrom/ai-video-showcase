@@ -157,6 +157,7 @@ Across the whole session, 98.8% of input tokens were earlier context read back f
 | Rebuild | Rebuild one small part and measure it | Not started |
 | Compare | The same brief on both routes; cross-vendor checking | Not started |
 | Demonstrate | A short demonstration for teams | Not started |
+| Reverse intake (Dec exploration) | Reverse-path probe: extracting spoken transcripts and structured notes from reference videos with local speech-to-text and token accounting (prototype tested locally; platform session scripts kept private) | In progress (prototype) |
 
 ## References
 
