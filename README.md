@@ -24,7 +24,7 @@ Most "AI video" is made by a model that generates the picture. This study looks 
 | [4 The films](#4-the-films) | What was made, for whom, and where to see it |
 | [5 How a film is made](#5-how-a-film-is-made) | Stages, and who decides |
 | [6 Evaluation](#6-evaluation) | Checks and cost |
-| [7 Findings](#7-findings) · [8 Limitations](#8-limitations) · [9 Roadmap](#9-roadmap) | What failed, what is not shown, what comes next |
+| [7 Findings](#7-findings) · [8 Limitations](#8-limitations) | What failed, what is not shown |
 
 ## 1 Introduction
 
@@ -147,18 +147,6 @@ Across the whole session, 98.8% of input tokens were earlier context read back f
 - **Quality was judged by the maker.** The agent does not hear or watch the film as a viewer does, and the voices are synthetic.
 - **The checker is not independent of the model** (6.1). The project films and brief 1 were not checked this way.
 - **Cost is a partial picture.** Helper agents, the research and the maker's own time are outside the figures.
-
-## 9 Roadmap
-
-| Step | Content | State |
-|---|---|---|
-| Use | Survey the tools; make films with them | Done, repeated as tools change |
-| Take apart | Understand what each tool does at each stage | Started |
-| Rebuild | Rebuild one small part and measure it | Not started |
-| Compare | The same brief on both routes | Not started |
-| Demonstrate | A short demonstration for teams | Not started |
-| Reverse intake | Notes from reference videos | In progress (prototype) |
-| UI/UX & interaction design extension | Extending into UI/UX design | Scope added |
 
 ## References
 
