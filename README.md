@@ -22,7 +22,6 @@ Most "AI video" is made by a model that generates the picture. This study looks 
 | [2 What this gives an organisation](#2-what-this-gives-an-organisation) | In plain words |
 | [3 Survey](#3-survey) | Forty open tools, licences, how fast they change |
 | [4 The films](#4-the-films) | What was made, for whom, and where to see it |
-| [5 How a film is made](#5-how-a-film-is-made) | Stages, and who decides |
 | [6 Evaluation](#6-evaluation) | Checks and cost |
 | [7 Findings](#7-findings) · [8 Limitations](#8-limitations) | What failed, what is not shown |
 
@@ -58,9 +57,9 @@ A project has to be understood quickly by people who will not read its documenta
 |---|---|---|
 | Can AI make a film about our product or project? | Yes, if there is real material to show: a working interface, real data, real recordings | [4](#4-the-films) |
 | Will what is on screen be right? | Only if each claim is traced to a source and checked by someone other than the writer | [6.1](#61-checks) |
-| Can we change it later? | Yes. Because the film is code, one line or one figure can be changed and the film rendered again | [5](#5-how-a-film-is-made) |
+| Can we change it later? | Yes. Because the film is code, one line or one figure can be changed and the film rendered again | — |
 | What does one cost? | Money was not measured; model usage per piece was | [6.2](#62-cost) |
-| Who is responsible? | A person. Nothing is published without their approval | [5](#5-how-a-film-is-made) |
+| Who is responsible? | A person. Nothing is published without their approval | — |
 
 What this does **not** show: audience response, watch time or return on investment. None of these were measured.
 
@@ -95,14 +94,6 @@ Forty tools, templates and catalogues were recorded in early November and checke
 No video-generation model was used. The films use the projects' own interfaces, recordings and data where these exist, with drawn scenes, diagrams and stock photographs for the rest. Concept work and synthetic data are labelled in the film or on its page. All six project pages answered when checked on 29 November 2026. The weekly brief is posted by its editor, by hand, after review.
 
 **Set aside.** Not everything that was made was used. A first personal reel, a style test, a first version of the payment film, a silent film and a one-minute cut were made and then dropped or replaced.
-
-## 5 How a film is made
-
-![Stages of a film and who decides](images/stages.en.svg)
-
-The person decides who the film is for and what it must say, picks the reference, and approves the outline before the film is built. Agents do the writing, drawing, sound, rendering and first checks. Publishing needs the person's approval.
-
-**What this report leaves out, on purpose.** Prompts, templates, timelines, style rules, sound and render settings, and the film code are not published. This page reports what was done and what came of it; it is not a guide to repeating it. I am happy to talk through the rest.
 
 ## 6 Evaluation
 
