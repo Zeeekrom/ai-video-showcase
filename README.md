@@ -2,13 +2,13 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Film-making with coding agents, extending into UI/UX and interactive experience design possibilities and efficiency**
+**Film-making with coding agents, extending into UI/UX design**
 
 ## Abstract
 
 Most "AI video" is made by a model that generates the picture. This study looks at another route: a coding agent writes the film as code, and a renderer draws every frame. The difference matters when what is on screen has to be exact. Two recent benchmarks of video generation models report that legible, accurate on-screen text is still difficult for them [1, 2], and project films are largely made of text, interfaces, data and real evidence, where one wrong digit is a wrong claim.
 
-**The purpose of this project is to find out what the code route can and cannot do today**, by surveying the open tools and by making real films with them — and, building on the same code-driven motion and visual pipeline without changing the project name, **expanding the study into how AI changes UI/UX design, interface interaction and overall user-experience workflows in terms of both feasibility and speed**. It is one of a series of technology studies that use a tool, take it apart, rebuild a small part and compare.
+**The purpose of this project is to find out what the code route can and cannot do today**, by surveying the open tools and by making real films with them. It is one of a series of technology studies that use a tool, take it apart, rebuild a small part and compare.
 
 **The project is in progress.** Between 3 and 22 November 2026, nine pieces were finished: six project films (16 minutes in total) and three issues of a weekly news brief (5 minutes). Forty open repositories were surveyed and re-checked on 29 November. The films were written by agents and directed and signed off by one person. Rebuilding and comparing have not started.
 
@@ -133,10 +133,10 @@ Across the whole session, 98.8% of input tokens were earlier context read back f
 
 ## 7 Findings
 
-1. **Start with the viewer.** A style test was dropped, and a first choice of references made by look had to be redone. Starting from the viewer and the message worked better.
-2. **A style without its kind of evidence is decoration.** The first payment film borrowed the look of an investigation but had almost no real footage. It became one when real recordings replaced typeset text.
-3. **Checks miss what a person notices.** Sound effects that had passed the loudness checks were alarming to hear. A film that had passed its checks would not play in the maker's browser; it and three others were re-encoded. A few leading frames looked like an inserted slide. All three were found by the person watching.
-4. **A separate checker finds what the writer does not.** 31 problems were found in two news briefs and their source notes before publication, including a goal worded as an established fact.
+1. **Start with the viewer.**
+2. **A style without its kind of evidence is decoration.**
+3. **Checks miss what a person notices.** Three problems that had passed the checks were found by the person watching.
+4. **A separate checker finds what the writer does not.** 31 problems were found in two news briefs and their source notes before publication.
 5. **Tool lists expire in weeks.** Check again before starting.
 
 ## 8 Limitations
@@ -155,10 +155,10 @@ Across the whole session, 98.8% of input tokens were earlier context read back f
 | Use | Survey the tools; make films with them | Done, repeated as tools change |
 | Take apart | Understand what each tool does at each stage | Started |
 | Rebuild | Rebuild one small part and measure it | Not started |
-| Compare | The same brief on both routes; cross-vendor checking | Not started |
+| Compare | The same brief on both routes | Not started |
 | Demonstrate | A short demonstration for teams | Not started |
-| Reverse intake (Dec exploration) | Reverse-path probe: extracting spoken transcripts and structured notes from reference videos with local speech-to-text and token accounting (prototype tested locally; platform session scripts kept private) | In progress (prototype) |
-| UI/UX & interaction design extension | Extending from code-rendered motion into UI/UX design, interactive prototyping and user-experience efficiency with AI agents | Scope added |
+| Reverse intake | Notes from reference videos | In progress (prototype) |
+| UI/UX & interaction design extension | Extending into UI/UX design | Scope added |
 
 ## References
 
