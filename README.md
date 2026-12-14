@@ -4,6 +4,8 @@
 
 **Film-making with coding agents, extending into UI/UX design**
 
+> **Reading room (invite only):** fuller design notes, diagrams, data and selected code excerpts. [Sign in with your email →](https://invite.evanh.dev/t4/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+
 ## Abstract
 
 Most "AI video" is made by a model that generates the picture. This study looks at another route: a coding agent writes the film as code, and a renderer draws every frame. The difference matters when what is on screen has to be exact. Two recent benchmarks of video generation models report that legible, accurate on-screen text is still difficult for them [1, 2], and project films are largely made of text, interfaces, data and real evidence, where one wrong digit is a wrong claim.
