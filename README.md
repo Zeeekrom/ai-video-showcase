@@ -2,7 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Film-making with coding agents, extending into UI/UX design**
+**Film-making with coding agents, extending into UI/UX design**. **Research**: nine pieces finished so far; rebuilding and comparing have not started.
+
+| | |
+|---|---|
+| **Problem** | A project has to be understood fast by people who will not read its documents, and a hand-made film takes days. Video-generation models still struggle to draw clear, correct on-screen text, and these films are mostly text, interfaces and numbers, where one wrong digit is a false claim. |
+| **What I built** | Films written as code by coding agents and drawn frame by frame by a renderer, with no video-generation model: six project films and three weekly news briefs so far, built on open-source film templates and style libraries, plus a survey of 40 open tools. |
+| **Key choice** | Code instead of a video-generation model, because the text and numbers on screen must be exact; the price is that there has to be real material to show, such as a working interface or real data. Nothing is published without a person's approval. |
+| **Results** | Nine pieces finished between 3 and 22 Nov 2026: six project films (16 minutes in all) and three news briefs (5 minutes), lengths measured on the finished files. A separate checking session found 31 problems in two of the briefs before publication, all fixed (counted from the check records). |
+| **My part, AI's part** | AI coding agents (mostly Claude Code) write each film as code. I decide who it is for and what it says, how it is checked, and I accept or reject every piece. For the news briefs, a separate agent session re-reads the sources to check the text, so the writer does not check its own work. |
+| **What went wrong, and limits** | Three problems passed every automatic check and were noticed only by a person watching the film. Limits: one person on one machine, no outside viewer has judged any film, only the code route was tested (no comparison with a video-generation model), and the checking agent comes from the same model family as the writer. |
+| **Tools** | Claude Code · Playwright · Kokoro (speech synthesis) · faster-whisper (speech recognition) · FFmpeg |
 
 > [!IMPORTANT]
 > **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
