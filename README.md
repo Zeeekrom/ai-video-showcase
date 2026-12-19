@@ -25,7 +25,7 @@ Most "AI video" is made by a model that generates the picture. This study looks 
 
 **The purpose of this project is to find out what the code route can and cannot do today**, by surveying the open tools and by making real films with them. It is one of a series of technology studies that use a tool, take it apart, rebuild a small part and compare.
 
-**The project is in progress.** Between 3 and 22 November 2026, nine pieces were finished: six project films (16 minutes in total) and three issues of a weekly news brief (5 minutes). Forty open repositories were surveyed and re-checked on 29 November. The films were written by agents and directed and signed off by one person. Rebuilding and comparing have not started.
+**The project is paused part-way.** Between 3 and 22 November 2026, nine pieces were finished: six project films (16 minutes in total) and three issues of a weekly news brief (5 minutes). Forty open repositories were surveyed and re-checked on 29 November. The films were written by agents and directed and signed off by one person. Rebuilding and comparing have not started.
 
 **Keywords:** AI video, coding agents, code-rendered film, motion graphics, text-to-speech, fact checking, human sign-off
 
@@ -166,6 +166,6 @@ References 1 and 2 were read as abstracts.
 
 Film source, prompts, templates and working records are not published here; a walkthrough of how a film was made is available on request. [Message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-In active development. An independent portfolio project, not affiliated with or endorsed by any vendor or project named here. Third-party tools and licences: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Paused. An independent portfolio project, not affiliated with or endorsed by any vendor or project named here. Third-party tools and licences: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 © 2026 AI Video Lab. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted, and the project's work and design may not be rebuilt, whether by hand, with automated tools or with AI cloning tools. The content may not be scraped, bulk-downloaded or used to train or evaluate AI models. Third-party material keeps its own licence. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
