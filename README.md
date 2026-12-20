@@ -2,14 +2,14 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Film-making with coding agents, extending into UI/UX design**. **Research**: nine pieces finished so far; rebuilding and comparing have not started.
+**Film-making with coding agents, extending into UI/UX design**. **Research**: ten published pieces so far; rebuilding and comparing have not started.
 
 | | |
 |---|---|
 | **Problem** | A project has to be understood fast by people who will not read its documents, and a hand-made film takes days. Video-generation models still struggle to draw clear, correct on-screen text, and these films are mostly text, interfaces and numbers, where one wrong digit is a false claim. |
-| **What I built** | Films written as code by coding agents and drawn frame by frame by a renderer, with no video-generation model: six project films and three weekly news briefs so far, built on open-source film templates and style libraries, plus a survey of 40 open tools. |
+| **What I built** | Films written as code by coding agents and drawn frame by frame by a renderer, with no video-generation model: six project films, three weekly news briefs and an introduction film so far, built on open-source film templates and style libraries, plus a survey of 40 open tools. |
 | **Key choice** | Code instead of a video-generation model, because the text and numbers on screen must be exact; the price is that there has to be real material to show, such as a working interface or real data. Nothing is published without a person's approval. |
-| **Results** | Nine pieces finished between 3 and 22 Nov 2026: six project films (16 minutes in all) and three news briefs (5 minutes), lengths measured on the finished files. A separate checking session found 31 problems in two of the briefs before publication, all fixed (counted from the check records). |
+| **Results** | Nine pieces finished between 3 and 22 Nov 2026: six project films (16 minutes in all) and three news briefs (5 minutes), lengths measured on the finished files. A 37-second introduction film followed on 20 December. A separate checking session found 31 problems in two of the briefs before publication, all fixed (counted from the check records). |
 | **My part, AI's part** | AI coding agents (mostly Claude Code) write each film as code. I decide who it is for and what it says, how it is checked, and I accept or reject every piece. For the news briefs, a separate agent session re-reads the sources to check the text, so the writer does not check its own work. |
 | **What went wrong, and limits** | Three problems passed every automatic check and were noticed only by a person watching the film. Limits: one person on one machine, no outside viewer has judged any film, only the code route was tested (no comparison with a video-generation model), and the checking agent comes from the same model family as the writer. |
 | **Tools** | Claude Code · Playwright · Kokoro (speech synthesis) · faster-whisper (speech recognition) · FFmpeg |
@@ -25,7 +25,7 @@ Most "AI video" is made by a model that generates the picture. This study looks 
 
 **The purpose of this project is to find out what the code route can and cannot do today**, by surveying the open tools and by making real films with them. It is one of a series of technology studies that use a tool, take it apart, rebuild a small part and compare.
 
-**The project is in progress.** Between 3 and 22 November 2026, nine pieces were finished: six project films (16 minutes in total) and three issues of a weekly news brief (5 minutes). Forty open repositories were surveyed and re-checked on 29 November. The films were written by agents and directed and signed off by one person. Rebuilding and comparing have not started.
+**The project is in progress.** Between 3 and 22 November 2026, nine pieces were finished: six project films (16 minutes in total) and three issues of a weekly news brief (5 minutes). A 37-second introduction film followed on 20 December. Forty open repositories were surveyed and re-checked on 29 November. The films were written by agents and directed and signed off by one person. Rebuilding and comparing have not started.
 
 **Keywords:** AI video, coding agents, code-rendered film, motion graphics, text-to-speech, fact checking, human sign-off
 
@@ -37,8 +37,8 @@ Most "AI video" is made by a model that generates the picture. This study looks 
 | [2 What this gives an organisation](#2-what-this-gives-an-organisation) | In plain words |
 | [3 Survey](#3-survey) | Forty open tools, licences, how fast they change |
 | [4 The films](#4-the-films) | What was made, for whom, and where to see it |
-| [6 Evaluation](#6-evaluation) | Checks and cost |
-| [7 Findings](#7-findings) · [8 Limitations](#8-limitations) | What failed, what is not shown |
+| [5 Evaluation](#5-evaluation) | Checks and cost |
+| [6 Findings](#6-findings) · [7 Limitations](#7-limitations) | What failed, what is not shown |
 
 ## 1 Introduction
 
@@ -60,10 +60,10 @@ A project has to be understood quickly by people who will not read its documenta
 | | Objective | How it is measured | Result so far |
 |---|---|---|---|
 | O1 | Map the open tools | Repositories surveyed and re-checked | 40, snapshot of 29 November — **met** |
-| O2 | Make real films from real projects | Finished pieces | Six project films, three news briefs — **met** |
-| O3 | Claims that can be traced | Pieces that keep a file of sources | Seven of nine — **partly met** |
+| O2 | Make real films from real projects | Finished pieces | Six project films, three news briefs, one introduction film — **met** |
+| O3 | Claims that can be traced | Pieces that keep a file of sources | Seven of the nine November pieces — **partly met** |
 | O4 | Independent checking of the content | Pieces checked by a separate session | Two news briefs — **partly met** |
-| O5 | Measure the cost | Calls and tokens per piece | Seven of nine pieces, writing session only — **partly met** |
+| O5 | Measure the cost | Calls and tokens per piece | Seven of the nine November pieces, writing session only — **partly met** |
 | O6 | Take apart, rebuild and compare | Small rebuilt parts; the same brief on both routes | **Not started** |
 
 ## 2 What this gives an organisation
@@ -71,9 +71,9 @@ A project has to be understood quickly by people who will not read its documenta
 | A question an organisation would ask | What this study shows | Evidence |
 |---|---|---|
 | Can AI make a film about our product or project? | Yes, if there is real material to show: a working interface, real data, real recordings | [4](#4-the-films) |
-| Will what is on screen be right? | Only if each claim is traced to a source and checked by someone other than the writer | [6.1](#61-checks) |
+| Will what is on screen be right? | Only if each claim is traced to a source and checked by someone other than the writer | [5.1](#51-checks) |
 | Can we change it later? | Yes. Because the film is code, one line or one figure can be changed and the film rendered again | — |
-| What does one cost? | Money was not measured; model usage per piece was | [6.2](#62-cost) |
+| What does one cost? | Money was not measured; model usage per piece was | [5.2](#52-cost) |
 | Who is responsible? | A person. Nothing is published without their approval | — |
 
 What this does **not** show: audience response, watch time or return on investment. None of these were measured.
@@ -104,15 +104,18 @@ Forty tools, templates and catalogues were recorded in early November and checke
 | [Payment Reconciliation Engine](https://zeeekrom.github.io/payment-reconciliation-engine/film/) | 3:57 | Engineers and technical managers | Engineering investigation on real recordings |
 | [Little Red: Sequel](https://zeeekrom.github.io/little-red-sequel/film/) | 3:15 | Game and design audiences | Pixel-style project introduction |
 | [Cyber Finance City](https://zeeekrom.github.io/cyber-finance-city/film/) | 1:24 | Training, simulation and AI application teams | Hologram-style system scan |
+| [Introduction film](https://zeeekrom.github.io/Zeeekrom/film/) | 0:37 | People hiring, and anyone new to my work | Animated short, music and sound effects only |
 | Tasmania Student Notes weekly brief, three issues ([LinkedIn Page](https://www.linkedin.com/company/144045910/): [Issue 1](https://tas-stu-notes-preview.azurewebsites.net/weekly-brief-1/) · [Issue 2](https://tas-stu-notes-preview.azurewebsites.net/weekly-brief-2/); Issue 3 on LinkedIn Page) | 1:13, 1:46, 2:07 | Students in Tasmania | News-package brief with an AI voice |
 
-No video-generation model was used. The films use the projects' own interfaces, recordings and data where these exist, with drawn scenes, diagrams and stock photographs for the rest. Concept work and synthetic data are labelled in the film or on its page. All six project pages answered when checked on 29 November 2026. The weekly brief is posted by its editor, by hand, after review.
+No video-generation model was used. The introduction film moves AI-generated illustrations with code; the project films use the projects' own interfaces, recordings and data where these exist, with drawn scenes, diagrams and stock photographs for the rest. Concept work and synthetic data are labelled in the film or on its page. All six project pages answered when checked on 29 November 2026. The weekly brief is posted by its editor, by hand, after review.
+
+**Not on this page.** A four-minute narrated overview of sixteen projects, finished on 20 December, is on the front page of the [invite-only reading room](https://invite.evanh.dev/request/).
 
 **Set aside.** Not everything that was made was used. A first personal reel, a style test, a first version of the payment film, a silent film and a one-minute cut were made and then dropped or replaced.
 
-## 6 Evaluation
+## 5 Evaluation
 
-### 6.1 Checks
+### 5.1 Checks
 
 | Check | Result |
 |---|---|
@@ -120,12 +123,12 @@ No video-generation model was used. The films use the projects' own interfaces, 
 | Loudness of the nine finished files, measured on 29 November | −14.0 to −16.0 LUFS |
 | Independent check, news brief 2 | 9 problems in the text, corrected before publication |
 | Independent check, news brief 3 | 7 problems in the text and its source notes, and 15 in the finished film (1 high, 4 medium, 10 low), corrected before publication |
-| Pieces that keep a file of sources | 7 of 9 |
+| November pieces that keep a file of sources | 7 of 9 |
 | Listening | No outside audience; the maker watched the films |
 
 The independent checker was a separate agent session that read the sources itself. It used the same model family as the writer, so it is a second look and not a second opinion.
 
-### 6.2 Cost
+### 5.2 Cost
 
 Nine pieces of work from the writing session, seven of them finished pieces that are published, one a first version and one a film that was dropped. Later revisions and helper agents are not counted, and the time windows were set by hand from message times.
 
@@ -137,7 +140,7 @@ Nine pieces of work from the writing session, seven of them finished pieces that
 
 Across the whole session, 98.8% of input tokens were earlier context read back from cache. Cost follows how much conversation is carried into each call more than how long the film is.
 
-## 7 Findings
+## 6 Findings
 
 1. **Start with the viewer.**
 2. **A style without its kind of evidence is decoration.**
@@ -145,13 +148,13 @@ Across the whole session, 98.8% of input tokens were earlier context read back f
 4. **A separate checker finds what the writer does not.** 31 problems were found in two news briefs and their source notes before publication.
 5. **Tool lists expire in weeks.** Check again before starting.
 
-## 8 Limitations
+## 7 Limitations
 
-- **Small and one-sided.** One person, one machine, nine pieces, all about that person's own projects or publication. Nobody outside was asked to judge them.
+- **Small and one-sided.** One person, one machine, ten published pieces, all about that person's own projects or publication. Nobody outside was asked to judge them.
 - **Only one route was tested.** The comparison with a video-generation model has not been made, so nothing here shows that one route is better.
 - **The survey is not a benchmark.** It was done from repository pages and galleries. Most sample films were not watched in full, and star counts measure attention only.
 - **Quality was judged by the maker.** The agent does not hear or watch the film as a viewer does, and the voices are synthetic.
-- **The checker is not independent of the model** (6.1). The project films and brief 1 were not checked this way.
+- **The checker is not independent of the model** (5.1). The project films and brief 1 were not checked this way.
 - **Cost is a partial picture.** Helper agents, the research and the maker's own time are outside the figures.
 
 ## References
