@@ -14,7 +14,10 @@
 | **What went wrong, and limits** | Three problems passed every automatic check and were noticed only by a person watching the film. Limits: one person on one machine, no outside viewer has judged any film, only the code route was tested (no comparison with a video-generation model), and the checking agent comes from the same model family as the writer. |
 | **Tools** | Claude Code · Playwright · Kokoro (speech synthesis) · faster-whisper (speech recognition) · FFmpeg |
 
-> A fuller write-up of this project (design notes, diagrams, data and selected code) comes with my job applications, or [ask me for it](https://invite.evanh.dev/request/).
+> [!IMPORTANT]
+> **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
+>
+> [![Ask for the materials](https://img.shields.io/badge/Ask%20for%20the%20materials-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already have access? Sign in →](https://img.shields.io/badge/Already%20have%20access%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/t4/)
 
 ## Abstract
 
@@ -106,7 +109,7 @@ Forty tools, templates and catalogues were recorded in early November and checke
 
 No video-generation model was used. The introduction film moves AI-generated illustrations with code; the project films use the projects' own interfaces, recordings and data where these exist, with drawn scenes, diagrams and stock photographs for the rest. Concept work and synthetic data are labelled in the film or on its page. All six project pages answered when checked on 29 November 2026. The weekly brief is posted by its editor, by hand, after review.
 
-**Not on this page.** A four-minute narrated overview of sixteen projects, finished on 20 December, comes with the fuller write-ups in my job applications, or [ask me for it](https://invite.evanh.dev/request/).
+**Not on this page.** A four-minute narrated overview of sixteen projects, finished on 20 December, is in the full project materials (“Project notes” on my résumé), or [ask me for it](https://invite.evanh.dev/request/).
 
 **Set aside.** Not everything that was made was used. A first personal reel, a style test, a first version of the payment film, a silent film and a one-minute cut were made and then dropped or replaced.
 
