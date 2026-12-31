@@ -14,6 +14,10 @@
 | **出过的问题和局限** | 有三个问题通过了全部自动检查，是人看片子时才发现的。局限：一个人、一台电脑，没有外部观众评过任何一支片子；只测了代码这一条路，没和视频生成模型比过；核查的智能体和写片的出自同一个模型系列。 |
 | **用了什么** | Claude Code · Playwright · Kokoro（语音合成）· faster-whisper（语音识别）· FFmpeg |
 
+<a href="images/poster.zh.jpg"><img src="images/poster.zh.jpg" width="300" alt="一页海报"></a>
+
+**一页海报** · [English](images/poster.en.jpg)
+
 > [!IMPORTANT]
 > **想看完整的项目材料？** 设计说明、结构图、数据和关键代码都在里面。如果你有我的简历，点简历里的“Project notes”就能直接查看；也可以留个邮箱，我给你开通。
 >

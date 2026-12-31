@@ -14,6 +14,10 @@
 | **What went wrong, and limits** | Three problems passed every automatic check and were noticed only by a person watching the film. Limits: one person on one machine, no outside viewer has judged any film, only the code route was tested (no comparison with a video-generation model), and the checking agent comes from the same model family as the writer. |
 | **Tools** | Claude Code · Playwright · Kokoro (speech synthesis) · faster-whisper (speech recognition) · FFmpeg |
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](images/poster.zh.jpg)
+
 > [!IMPORTANT]
 > **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
 >
