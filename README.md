@@ -2,14 +2,20 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Film-making with coding agents, extending into UI/UX design**. **Research**: fifteen published pieces so far; rebuilding and comparing have not started.
+**Film-making with coding agents, extending into UI/UX design**. **Research**: sixteen published pieces so far; rebuilding and comparing have not started.
+
+<p align="center">
+  <a href="https://zeeekrom.github.io/ai-video-showcase/film/"><img src="film/preview.jpg" width="720" alt="Cover of The Bird Always Sings: one orange bird with open eyes in a row of crying black birds"></a><br>
+  <b><a href="https://zeeekrom.github.io/ai-video-showcase/film/">▶ Watch The Bird Always Sings</a></b> · 6:22 · music only, lyrics on screen in English and Chinese<br>
+  Every bird in the music box sings the same song. One would rather sing its own.
+</p>
 
 | | |
 |---|---|
 | **Problem** | A project has to be understood fast by people who will not read its documents, and a hand-made film takes days. Video-generation models still struggle to draw clear, correct on-screen text, and these films are mostly text, interfaces and numbers, where one wrong digit is a false claim. |
-| **What I built** | Films written as code by coding agents and drawn frame by frame by a renderer, with no video-generation model: six project films, five films about technology studies, three weekly news briefs and an introduction film so far, plus a survey of 40 open tools. |
-| **Key choice** | Code instead of a video-generation model, because the text and numbers on screen must be exact; the price is that there has to be real material to show, such as a working interface or real data. Nothing is published without a person's approval. |
-| **Results** | Nine pieces finished between 3 and 22 Nov 2026: six project films (16 minutes in all) and three news briefs (5 minutes), lengths measured on the finished files. A 37-second introduction film followed on 20 December. On 1 January 2027 five films about technology studies were published (8 min 25 s in all), and the LifeOps Atlas film was replaced by a new 1 min 34 s cut. A separate checking session found 31 problems in two of the briefs before publication, all fixed (counted from the check records). |
+| **What I built** | Films written as code by coding agents and drawn frame by frame by a renderer, with no video-generation model: six project films, five films about technology studies, three weekly news briefs, an introduction film and a music film so far, plus a survey of 40 open tools. |
+| **Key choice** | Code instead of a video-generation model, because the text and numbers on screen must be exact; the price is that a project film needs real material to show, such as a working interface or real data. Nothing is published without a person's approval. |
+| **Results** | Nine pieces finished between 3 and 22 Nov 2026: six project films (16 minutes in all) and three news briefs (5 minutes), lengths measured on the finished files. A 37-second introduction film followed on 20 December. On 1 January 2027 five films about technology studies were published (8 min 25 s in all), and the LifeOps Atlas film was replaced by a new 1 min 34 s cut; a music film of 6 min 22 s followed. A separate checking session found 31 problems in two of the briefs before publication, all fixed (counted from the check records). |
 | **What went wrong, and limits** | Three problems passed every automatic check and were noticed only by a person watching the film. Limits: one person on one machine, no outside viewer has judged any film, only the code route was tested (no comparison with a video-generation model), and the checking agent comes from the same model family as the writer. |
 | **Tools** | Claude Code · Playwright · Kokoro (speech synthesis) · faster-whisper (speech recognition) · FFmpeg |
 
@@ -28,7 +34,7 @@ Most "AI video" is made by a model that generates the picture. This study looks 
 
 **The purpose of this project is to find out what the code route can and cannot do today**, by surveying the field and by making real films. It is one of a series of technology studies that use a tool, take it apart, rebuild a small part and compare.
 
-**The project is in progress.** Between 3 and 22 November 2026, nine pieces were finished: six project films (16 minutes in total) and three issues of a weekly news brief (5 minutes). A 37-second introduction film followed on 20 December, and five films about technology studies (8 min 25 s in total) on 1 January 2027. Forty open repositories were surveyed and re-checked on 29 November. The films were written by agents and directed and signed off by one person. Rebuilding and comparing have not started.
+**The project is in progress.** Between 3 and 22 November 2026, nine pieces were finished: six project films (16 minutes in total) and three issues of a weekly news brief (5 minutes). A 37-second introduction film followed on 20 December, and five films about technology studies (8 min 25 s in total) on 1 January 2027; then came a music film of 6 min 22 s, The Bird Always Sings. Forty open repositories were surveyed and re-checked on 29 November. The films were written by agents and directed and signed off by one person. Rebuilding and comparing have not started.
 
 **Keywords:** AI video, coding agents, code-rendered film, motion graphics, text-to-speech, fact checking, human sign-off
 
@@ -63,7 +69,7 @@ A project has to be understood quickly by people who will not read its documenta
 | | Objective | How it is measured | Result so far |
 |---|---|---|---|
 | O1 | Map the open tools | Repositories surveyed and re-checked | 40, snapshot of 29 November — **met** |
-| O2 | Make real films from real projects | Finished pieces | Six project films, five films about technology studies, three news briefs, one introduction film — **met** |
+| O2 | Make real films from real projects | Finished pieces | Six project films, five films about technology studies, three news briefs, one introduction film, one music film — **met** |
 | O3 | Claims that can be traced | Pieces that keep a file of sources | Seven of the nine November pieces — **partly met** |
 | O4 | Independent checking of the content | Pieces checked by a separate session | Two news briefs — **partly met** |
 | O5 | Measure the cost | Calls and tokens per piece | Seven of the nine November pieces, writing session only — **partly met** |
@@ -113,9 +119,10 @@ Forty tools, templates and catalogues were recorded in early November and checke
 | [Personal Memory & Intelligence Loop](https://zeeekrom.github.io/personal-memory-radar-showcase/film/) | 1:27 | Non-technical viewers | Narrated short on a daily brief |
 | [Personal Memory & Intelligence Loop, technical walkthrough](https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/) | 2:53 | Engineers | Narrated, one record followed line by line |
 | [Introduction film](https://zeeekrom.github.io/Zeeekrom/film/) | 0:37 | People hiring, and anyone new to my work | Animated short, music and sound effects only |
+| [The Bird Always Sings](https://zeeekrom.github.io/ai-video-showcase/film/) | 6:22 | General viewers | Music film, the story of one small bird; no voice, the lyrics are on screen |
 | Tasmania Student Notes weekly brief, three issues (on the [LinkedIn Page](https://www.linkedin.com/company/144045910/)) | 1:13, 1:46, 2:07 | Students in Tasmania, Australia | News-package brief with an AI voice |
 
-No video-generation model was used. The introduction film moves AI-generated illustrations with code; the other films use the projects' own interfaces, recordings and data where these exist, with drawn scenes, diagrams and stock photographs for the rest. Concept work and synthetic data are labelled in the film or on its page. All six project pages answered when checked on 29 November 2026, and the five technology-study films played when checked on 1 January 2027. The weekly brief is posted by its editor, by hand, after review.
+No video-generation model was used. The introduction film moves AI-generated illustrations with code; the pictures and music of The Bird Always Sings are made entirely by code; the other films use the projects' own interfaces, recordings and data where these exist, with drawn scenes, diagrams and stock photographs for the rest. Concept work and synthetic data are labelled in the film or on its page. All six project pages answered when checked on 29 November 2026, and the five technology-study films played when checked on 1 January 2027. The weekly brief is posted by its editor, by hand, after review.
 
 **Not on this page.** A four-minute narrated overview of sixteen projects, finished on 20 December, is in the full project materials (“Project notes” on my résumé), or [ask me for it](https://invite.evanh.dev/request/).
 
@@ -156,11 +163,11 @@ Across the whole session, 98.8% of input tokens were earlier context read back f
 
 ## 7 Limitations
 
-- **Small and one-sided.** One person, one machine, fifteen published pieces, all about that person's own projects or publication. Nobody outside was asked to judge them.
+- **Small and one-sided.** One person, one machine, sixteen published pieces, all that person's own projects, publication or creative work. Nobody outside was asked to judge them.
 - **Only one route was tested.** The comparison with a video-generation model has not been made, so nothing here shows that one route is better.
 - **The survey is not a benchmark.** It was done from repository pages and galleries. Most sample films were not watched in full, and star counts measure attention only.
 - **Quality was judged by the maker.** The agent does not hear or watch the film as a viewer does, and the voices are synthetic.
-- **The checker is not independent of the model** (5.1). The project films, the films about technology studies and brief 1 were not checked this way.
+- **The checker is not independent of the model** (5.1). The project films, the films about technology studies, the music film and brief 1 were not checked this way.
 - **Cost is a partial picture.** Helper agents, the research and the maker's own time are outside the figures.
 
 ## References
@@ -177,4 +184,4 @@ Film source, prompts, templates and working records are not published here; a wa
 
 In active development. An independent portfolio project, not affiliated with or endorsed by any vendor or project named here.
 
-© 2026 AI Video Lab. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted, and the project's work and design may not be rebuilt, whether by hand, with automated tools or with AI cloning tools. The content may not be scraped, bulk-downloaded or used to train or evaluate AI models. Third-party material keeps its own licence. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
+© 2026–2027 AI Video Lab. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted, and the project's work and design may not be rebuilt, whether by hand, with automated tools or with AI cloning tools. The content may not be scraped, bulk-downloaded or used to train or evaluate AI models. Third-party material keeps its own licence. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
